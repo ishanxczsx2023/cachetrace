@@ -71,9 +71,7 @@ def _pattern_matches(pattern: str, candidate: str, *, is_dir: bool) -> bool:
         return True
     if fnmatch.fnmatch(norm_cand, norm_pat):
         return True
-    if norm_pat.startswith("**/") and fnmatch.fnmatch(norm_cand, norm_pat[3:]):
-        return True
-    return False
+    return bool(norm_pat.startswith("**/") and fnmatch.fnmatch(norm_cand, norm_pat[3:]))
 
 
 def _is_ignored(rules: list[tuple[bool, str]], candidate: str, *, is_dir: bool) -> bool:
