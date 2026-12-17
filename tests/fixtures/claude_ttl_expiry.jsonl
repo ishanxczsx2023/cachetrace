@@ -1,0 +1,2 @@
+{"type": "assistant", "sessionId": "cl-ttl-06", "timestamp": "2026-12-10T15:00:00Z", "message": {"id": "msg_ttl1", "model": "claude-sonnet-5-5", "usage": {"input_tokens": 100, "cache_creation_input_tokens": 30000, "cache_read_input_tokens": 0, "output_tokens": 80}}}
+{"type": "assistant", "sessionId": "cl-ttl-06", "timestamp": "2026-12-10T15:18:00Z", "message": {"id": "msg_ttl2", "model": "claude-sonnet-5-5", "usage": {"input_tokens": 120, "cache_creation_input_tokens": 30500, "cache_read_input_tokens": 0, "output_tokens": 90}}}

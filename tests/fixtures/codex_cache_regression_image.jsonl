@@ -1,0 +1,5 @@
+{"type": "session_meta", "timestamp": "2026-12-11T10:00:00Z", "payload": {"id": "cx-reg-10", "model": "gpt-6.3-astra"}}
+{"type": "event_msg", "timestamp": "2026-12-11T10:00:10Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 50000, "cached_input_tokens": 45000, "output_tokens": 300}}}}
+{"type": "response_item", "timestamp": "2026-12-11T10:00:40Z", "payload": {"role": "user", "content": [{"type": "input_image", "image_url": "data:image/png;base64,AAA"}]}}
+{"type": "event_msg", "timestamp": "2026-12-11T10:00:42Z", "payload": {"type": "warning", "message": "CACHE_REGRESSION: prompt prefix dropped after media block"}}
+{"type": "event_msg", "timestamp": "2026-12-11T10:00:45Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 105000, "cached_input_tokens": 45000, "output_tokens": 700}}}}

@@ -1,0 +1,4 @@
+{"type": "session_meta", "timestamp": "2026-12-11T09:00:00Z", "payload": {"id": "cx-healthy-09", "model": "gpt-6.3-astra"}}
+{"type": "turn_context", "timestamp": "2026-12-11T09:00:01Z", "payload": {"model": "gpt-6.3-astra"}}
+{"type": "event_msg", "timestamp": "2026-12-11T09:00:10Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 30000, "cached_input_tokens": 0, "output_tokens": 400}, "last_token_usage": {"input_tokens": 30000, "cached_input_tokens": 0, "output_tokens": 400}}}}
+{"type": "event_msg", "timestamp": "2026-12-11T09:01:00Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 62000, "cached_input_tokens": 29500, "output_tokens": 900}, "last_token_usage": {"input_tokens": 32000, "cached_input_tokens": 29500, "output_tokens": 500}}}}

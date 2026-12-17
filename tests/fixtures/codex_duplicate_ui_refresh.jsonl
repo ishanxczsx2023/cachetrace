@@ -1,0 +1,6 @@
+{"type": "session_meta", "timestamp": "2026-12-11T11:00:00Z", "payload": {"id": "cx-dup-11", "model": "gpt-6.2-sol"}}
+{"type": "event_msg", "timestamp": "2026-12-11T11:00:01Z", "payload": {"type": "token_count", "info": null}}
+{"type": "event_msg", "timestamp": "2026-12-11T11:00:10Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 20000, "cached_input_tokens": 16000, "output_tokens": 200}}}}
+{"type": "event_msg", "timestamp": "2026-12-11T11:00:11Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 20000, "cached_input_tokens": 16000, "output_tokens": 200}}}}
+{"type": "event_msg", "timestamp": "2026-12-11T11:00:12Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 20000, "cached_input_tokens": 16000, "output_tokens": 200}}}}
+{"type": "event_msg", "timestamp": "2026-12-11T11:01:00Z", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 41000, "cached_input_tokens": 35000, "output_tokens": 450}}}}
