@@ -91,7 +91,10 @@ def test_scan_fail_on_waste_and_deduplication() -> None:
     assert main(["scan", str(healthy), "--fail-on-waste"], stdout=out_ok) == 0
 
     out_fail = io.StringIO()
-    assert main(["scan", str(bust), str(bust), "--fail-on-waste", "--format", "json"], stdout=out_fail) == 1
+    assert (
+        main(["scan", str(bust), str(bust), "--fail-on-waste", "--format", "json"], stdout=out_fail)
+        == 1
+    )
     data = json.loads(out_fail.getvalue())
     assert data["summary"]["session_count"] == 1
 
@@ -117,7 +120,9 @@ def test_scan_default_discovery_and_errors(
     codex_dir = tmp_path / ".codex" / "sessions"
     codex_dir.mkdir(parents=True)
     src_fixture = FIXTURES_DIR / "codex_healthy_rollout.jsonl"
-    (codex_dir / "rollout-01.jsonl").write_text(src_fixture.read_text(encoding="utf-8"), encoding="utf-8")
+    (codex_dir / "rollout-01.jsonl").write_text(
+        src_fixture.read_text(encoding="utf-8"), encoding="utf-8"
+    )
 
     assert default_transcript_dirs(tmp_path) == [codex_dir]
     monkeypatch.setattr(Path, "home", lambda: tmp_path)
@@ -168,7 +173,10 @@ def test_explain_subcommand_formats_and_errors(tmp_path: Path) -> None:
     assert "not found" in err.getvalue()
 
     err_bad = io.StringIO()
-    assert main(["explain", str(target), "--ttl-seconds", "-1"], stdout=io.StringIO(), stderr=err_bad) == 2
+    assert (
+        main(["explain", str(target), "--ttl-seconds", "-1"], stdout=io.StringIO(), stderr=err_bad)
+        == 2
+    )
 
 
 def test_doctor_subcommand_patch_fix_and_json(tmp_path: Path) -> None:
@@ -192,7 +200,10 @@ def test_doctor_subcommand_patch_fix_and_json(tmp_path: Path) -> None:
     assert doc_payload["applied"] is False
 
     out_fix = io.StringIO()
-    assert main(["doctor", str(tmp_path), "--fix", "--fail-on-issues", "--no-color"], stdout=out_fix) == 0
+    assert (
+        main(["doctor", str(tmp_path), "--fix", "--fail-on-issues", "--no-color"], stdout=out_fix)
+        == 0
+    )
     assert "Applied 2 rule(s)" in out_fix.getvalue()
 
     out_clean = io.StringIO()

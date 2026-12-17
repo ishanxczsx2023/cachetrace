@@ -133,7 +133,11 @@ def render_terminal_explain(report: SessionReport, *, use_color: bool = True) ->
     ]
     if not report.events:
         lines.append(
-            _style("No cache invalidations detected in this session.", _ANSI_GREEN, use_color=use_color)
+            _style(
+                "No cache invalidations detected in this session.",
+                _ANSI_GREEN,
+                use_color=use_color,
+            )
         )
         return "\n".join(lines)
 
