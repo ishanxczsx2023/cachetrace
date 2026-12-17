@@ -1,6 +1,7 @@
 # cachetrace
 
 [![CI](https://github.com/ishanxczsx2023/cachetrace/actions/workflows/ci.yml/badge.svg)](https://github.com/ishanxczsx2023/cachetrace/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/cachetrace.svg)](https://pypi.org/project/cachetrace/)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/ishanxczsx2023/cachetrace/blob/main/LICENSE)
 
@@ -23,8 +24,10 @@ Long coding-agent sessions rely on prefix prompt caching (often a 10x to 20x dis
 Run directly without API keys or external services:
 
 ~~~bash
-# Install from PyPI (once v0.1.0 is published) or directly from GitHub:
-pip install git+https://github.com/ishanxczsx2023/cachetrace.git
+# Install from PyPI (or run directly with uvx):
+pip install cachetrace
+# Or run zero-install:
+uvx cachetrace scan
 
 # Scan default local ~/.codex/sessions and ~/.claude/projects transcripts:
 cachetrace scan
