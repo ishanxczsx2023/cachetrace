@@ -85,9 +85,7 @@ def test_common_coercion_helpers() -> None:
         ("malformed_and_truncated.jsonl", Harness.CLAUDE_CODE),
     ],
 )
-def test_detect_harness_on_all_12_golden_fixtures(
-    filename: str, expected_harness: Harness
-) -> None:
+def test_detect_harness_on_all_12_golden_fixtures(filename: str, expected_harness: Harness) -> None:
     assert detect_harness(FIXTURES_DIR / filename) == expected_harness
 
 
