@@ -25,6 +25,9 @@ classifiers = [
 ]
 dependencies = []
 
+[project.scripts]
+cachetrace = "cachetrace.cli:main"
+
 [project.optional-dependencies]
 dev = [
     "mypy>=1.11.0",
